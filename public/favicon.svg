@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="url(#grad)"/>
+  <g transform="translate(50, 50)">
+    <!-- Spiral path -->
+    <path d="M0,0 
+      L10,0 
+      L10,-10 
+      L-10,-10 
+      L-10,10 
+      L20,10 
+      L20,-20 
+      L-20,-20 
+      L-20,20 
+      L30,20"
+      fill="none" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <!-- Prime dots on diagonal -->
+    <circle cx="-15" cy="-15" r="3" fill="white" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3" fill="white" opacity="0.9"/>
+    <circle cx="15" cy="15" r="3" fill="white" opacity="0.9"/>
+    <circle cx="22" cy="-8" r="2.5" fill="white" opacity="0.7"/>
+    <circle cx="-8" cy="22" r="2.5" fill="white" opacity="0.7"/>
+  </g>
+</svg>
